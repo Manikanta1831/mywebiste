@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Premium SaaS Landing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium SaaS landing page for cloud-based software deployment platforms.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <img src="assets/images/logo.jpg" alt="Cloud Application Logo" class="logo-img">
+    <span><h2>CLOUD APPLICATION</h2></span>
+  </div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#integrations">Integrations</a>
+    <a href="#cta">Contact</a>
+  </nav>
+  <div class="auth-buttons">
+    <button id="loginBtn" class="primary">Login</button>
+    <button id="logoutBtn" class="primary" style="display:none;">Logout</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="hero-title">Deploy Your Software to the Cloud</h1>
+  <p class="hero-subtitle">
+    Build, deploy, monitor, and scale your applications efficiently with secure cloud infrastructure.
+  </p>
+
+  <button class="btn primary hero-btn" id="startFreeTrialBtn">
+  Start Free Trial
+</button>
+
+</section>
+
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <h2>Cloud Platform Features</h2>
+  <div class="features-grid">
+    <div class="feature" data-desc="Deploy your applications instantly using automated CI/CD pipelines with zero downtime.">
+      ⚡ Fast Deployment
+      <span class="badge">Pro</span>
+      <p class="feature-desc"></p>
+    </div>
+    <div class="feature" data-desc="Enterprise-grade security with encryption, firewalls, and isolated cloud environments.">
+      🔒 Secure Infrastructure
+      <span class="badge">Pro</span>
+      <p class="feature-desc"></p>
+    </div>
+    <div class="feature" data-desc="Track performance, uptime, errors, and logs in real time with live dashboards and alerts.">
+      📊 Real-time Monitoring
+      <span class="badge">Adv</span>
+      <p class="feature-desc"></p>
+    </div>
+    <div class="feature" data-desc="Automatically scale resources up or down based on traffic and system demand.">
+      📈 Auto Scaling
+      <span class="badge">Enterprise</span>
+      <p class="feature-desc"></p>
+    </div>
+    <div class="feature" data-desc="Ensure 99.99% uptime with multi-region deployments and failover systems.">
+      🌐 High Availability
+      <span class="badge">Adv</span>
+      <p class="feature-desc"></p>
+    </div>
+    <div class="feature" data-desc="Protect your data with automated backups and fast recovery options.">
+      💾 Backup & Recovery
+      <span class="badge">Pro</span>
+      <p class="feature-desc"></p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="features" id="how-it-works">
+  <h2>How Cloud Deployment Works</h2>
+  <div class="features-grid">
+
+    <div class="feature" data-desc="Upload your application code or container directly from your local machine or Git repository.">
+      📦 Upload Your Software
+      <p class="feature-desc"></p>
+    </div>
+
+    <div class="feature" data-desc="Your software is deployed to secure, scalable cloud servers automatically.">
+      ☁️ Deploy to Cloud Servers
+      <p class="feature-desc"></p>
+    </div>
+
+    <div class="feature" data-desc="Monitor performance, auto-scale resources, and maintain uptime with built-in tools.">
+      📊 Monitor, Scale & Maintain
+      <p class="feature-desc"></p>
+    </div>
+
+    <div class="feature" data-desc="Go live with your application and deliver a fast, reliable experience to your users worldwide.">
+      🚀 Go Live Globally
+      <p class="feature-desc"></p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- PRICING -->
+ <section class="pricing" id="pricing">
+  <h1>Pricing Plans</h1>
+  <div class="plans">
+
+    <div class="plan free-trial" data-plan="Free Trial">
+      <h3>Free Trial</h3>
+      <p class="price">$0 / 7 days</p>
+      <p>Basic cloud deployment for testing & evaluation</p>
+      <button class="choose-btn">Start Free Trial</button>
+    </div>
+
+    <div class="plan" data-plan="Starter">
+      <h3>Starter</h3>
+      <p class="price">$9 / month</p>
+      <p>Secure SaaS cloud deployment for small projects</p>
+      <button class="choose-btn">Choose Plan</button>
+    </div>
+
+    <div class="plan" data-plan="Pro">
+      <h3>Pro</h3>
+      <p class="price">$29 / month</p>
+      <p>High-performance cloud deployment with monitoring</p>
+      <button class="choose-btn">Choose Plan</button>
+    </div>
+
+    <div class="plan" data-plan="Advanced">
+      <h3>Advanced</h3>
+      <p class="price">$59 / month</p>
+      <p>Advanced SaaS infrastructure with auto-scaling & analytics</p>
+      <button class="choose-btn">Choose Plan</button>
+    </div>
+
+    <div class="plan" data-plan="Enterprise">
+      <h3>Enterprise</h3>
+      <p class="price">$99 / month</p>
+      <p>Enterprise-grade security, compliance & dedicated support</p>
+      <button class="choose-btn">Choose Plan</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Reviews Section -->
+<section class="reviews" id="reviews">
+  <h2>What Our Clients Say</h2>
+  <div class="reviews-grid">
+    <div class="review">
+      <img src="assets/images/client1.jpg" alt="Client 1">
+      <p>"This cloud platform transformed our deployment workflow. Highly recommended!"</p>
+      <strong>- Alice M.</strong>
+    </div>
+    <div class="review">
+      <img src="assets/images/client2.jpg" alt="Client 2">
+      <p>"Reliable, fast, and secure. Our SaaS applications never ran smoother."</p>
+      <strong>- John D.</strong>
+    </div>
+    <div class="review">
+      <img src="assets/images/client3.jpg" alt="Client 3">
+      <p>"The team loves the automated scaling and monitoring tools."</p>
+      <strong>- Maria K.</strong>
+    </div>
+  </div>
+  
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-grid">
+    <div class="faq-item">
+      <h3>How secure is the platform?</h3>
+      <p class="faq-answer">We use enterprise-grade encryption, firewalls, and isolated cloud environments to protect your data.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can I scale resources automatically?</h3>
+      <p class="faq-answer">Yes, our platform automatically scales resources based on traffic and performance metrics.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is there a free trial?</h3>
+      <p class="faq-answer">Yes, contact us via the form below or email for a free trial and demo.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Which integrations are supported?</h3>
+      <p class="faq-answer">We integrate with GitHub, Docker, AWS, and many popular SaaS tools.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INTEGRATIONS -->
+<section class="integrations" id="integrations">
+  <h2>Integrations</h2>
+  <div class="integration-logos">
+     <img src="assets/images/aws.jpg" alt="AWS">
+     <img src="assets/images/docker.png" alt="Docker">
+     <img src="assets/images/github.jpg" alt="GitHub">
+      <img src="assets/images/kubernetes.png" alt="Kubernetes">
+     <img src="assets/images/slack.png" alt="Slack">
+
+  </div>
+</section>
+
+<!-- CTA / CONTACT -->
+<section class="cta" id="cta">
+  <h2>Get Started with Cloud Deployment Today</h2>
+  <p>Contact us for demos, questions, or enterprise inquiries. Trusted by over 100+ companies worldwide.</p>
+  <div class="trust-badges">
+    <span>SSL Secured</span>
+    <span>99.9% Uptime</span>
+    <span>Trusted by 100+ Companies</span>
+  </div>
+  <div class="contact-details" style="margin-top: 30px; font-size: 18px;">
+    <p><strong>Email:</strong> contact@cloudapp.com</p>
+    <p><strong>Phone:</strong> +91 9871290776 </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  © 2026 Cloud Application • Premium SaaS & Cloud Deployment Platform
+</footer>
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2> Create Account</h2>
+    <form id="loginForm">
+      <label>Email</label>
+      <input type="email" id="loginEmail" required>
+      <label>Password</label>
+      <input type="password" id="loginPassword" required>
+      <button type="submit" class="primary">Login</button>
+      <p><a href="#" id="showRegister">Don’t have an account? Register</a></p>
+      <p><a href="#" id="showForgot">Forgot Password?</a></p>
+    </form>
+  </div>
+</div>
+
+<!-- REGISTER MODAL -->
+<div id="registerModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Register</h2>
+    <form id="registerForm">
+      <label>Full Name</label>
+      <input type="text" id="fullName" required>
+      <label>Email</label>
+      <input type="email" id="registerEmail" required>
+      <label>Country</label>
+      <input type="text" id="country" required>
+      <label>Create Password</label>
+      <input type="password" id="registerPassword" required>
+      <label>Confirm Password</label>
+      <input type="password" id="registerConfirmPassword" required>
+      <button type="submit" class="primary">Register</button>
+      <p><a href="#" id="showLoginFromRegister">Already have an account? Login</a></p>
+    </form>
+  </div>
+</div>
+
+<!-- FORGOT PASSWORD MODAL -->
+<div id="forgotModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Reset Password</h2>
+    <form id="forgotForm">
+      <label>Email</label>
+      <input type="email" id="forgotEmail" required>
+
+      <label>New Password</label>
+      <input type="password" id="forgotNewPassword" required>
+
+      <label>Confirm Password</label>
+      <input type="password" id="forgotConfirmPassword" required>
+
+      <button type="submit" class="primary">Reset Password</button>
+      <p><a href="#" id="showLoginFromForgot">Back to Login</a></p>
+    </form>
+  </div>
+</div>
+
+
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
